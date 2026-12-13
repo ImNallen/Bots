@@ -46,7 +46,7 @@
     "@types/ws": "catalog:",
     "convex": "catalog:",
     "jose": "catalog:",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "typescript": "catalog:",
     "ws": "catalog:"
   }
